@@ -1,0 +1,1 @@
+* Historic Bitcoin prices found [here](http://api.bitcoincharts.com/v1/csv/)
